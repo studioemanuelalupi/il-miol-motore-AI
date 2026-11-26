@@ -37,7 +37,7 @@ const vuoto = () => new Paragraph({ spacing: { after: 60 }, children: [] });
 const C = [];
 C.push(p(run('ASSEMBLEA DEGLI ISCRITTI – STADIO DINO MANUZZI, CESENA – 26 NOVEMBRE 2026', { size: 18, bold: true, color: GREY })));
 C.push(p(run('Bilancio di genere 2025 – la scaletta', { size: 40, bold: true, color: BLU }), { spacing: { after: 60 } }));
-C.push(p(run('Durata indicativa 12-15 minuti. Sullo schermo il bilancio (versione v12); in mano questa scaletta. In arancio le frasi da dire, in viola cosa mostrare.', { size: 19, color: GREY })));
+C.push(p(run('Durata indicativa 12-15 minuti. Sullo schermo il bilancio (revisione CPO del 24/11, inviata il 25/11); in mano questa scaletta. In arancio le frasi da dire, in viola cosa mostrare.', { size: 19, color: GREY })));
 
 // ---------- APERTURA
 C.push(punto('▶', 'Apertura: la parola «assist»', '1-2 min'));
@@ -61,7 +61,7 @@ C.push(frase('Dietro ogni tabella ci sono colleghe e colleghi che conosciamo: ch
 C.push(punto('2', 'Chi siamo, cosa facciamo, come ci misuriamo', '3 min'));
 C.push(schermo('capitolo 4 (il Comitato) e capitolo 5 (obiettivi e risultati)'));
 C.push(b('Il Comitato 2026-2030: sette componenti, nominato il 23 febbraio 2026. Ringraziare il Comitato precedente e la Segreteria (Monica Valmori e Sara Maraldi).'));
-C.push(b([run('Per la prima volta un budget: '), run('1.500 euro', { bold: true }), run(' nel bilancio di previsione 2026. Fino al 2025 si lavorava gratis o con sponsor.')]));
+C.push(b([run('Per la prima volta un budget: '), run('1.500 euro', { bold: true }), run(' nel bilancio di previsione 2027. Fino al 2026 si lavorava gratis o con sponsor.')]));
 C.push(b('Cinque obiettivi per il quadriennio, “pochi ma buoni”: fare rete, formazione, giovani e professione, commercialisti nelle scuole (“Ti spiego le tasse”), un punto d’ascolto.'));
 C.push(b([run('Dopo il primo anno: '), run('2 fatti', { bold: true }), run(' (rete con Ravenna, Rimini e Consulenti del Lavoro; convegno del 19 giugno a Cesenatico), '), run('3 da avviare', { bold: true }), run(' (desk tirocinanti, scuole, punto d’ascolto).')]));
 C.push(schermo('capitolo 6, «Cariche istituzionali»'));
@@ -73,8 +73,8 @@ C.push(punto('3', 'Gli iscritti: Forlì, Emilia-Romagna, Italia', '2 min'));
 C.push(schermo('capitolo 6, Figura 2 e Figura 3 (classi di età)'));
 C.push(b([run('Donne iscritte: '), run('45,7% a Forlì', { bold: true }), run(', 42% in Emilia-Romagna, 33,9% in Italia.')]));
 C.push(b('Fino a 55 anni le donne sono la maggioranza in ogni classe d’età; tra 36 e 45 anni sono il 61%. La parità numerica arriva dai più giovani.'));
-C.push(b([run('Praticanti: '), run('60,6% donne', { bold: true }), run('. Ma tra i nuovi iscritti all’Albo del 2025 le donne sono 2 su 10.')]));
-C.push(b('Nel 2024 si è cancellato il 2,7% delle donne contro l’1,7% degli uomini (Italia 1,92% e 1,23%). Sotto i cinquant’anni hanno lasciato l’Albo 8 donne e 3 uomini.'));
+C.push(b([run('Praticanti: '), run('60,6% donne', { bold: true }), run('. Tra i nuovi iscritti all’Albo del 2025 le donne sono solo 2 su 10, mentre nel 2021-2024 erano il 64,3% (27 su 42).')]));
+C.push(b('Nel 2024 le donne hanno lasciato l’Albo più degli uomini, nel 2025 in pari numero (9 e 9). L’età media sale: da 51,6 a 53,6 anni in quattro anni, il ricambio è quasi fermo.'));
 C.push(frase('In campo le donne ci sono, e sono tante. Il punto è che restino in partita.'));
 
 // ---------- PUNTO 4
@@ -89,7 +89,7 @@ C.push(frase('Non è un problema di ingresso in campo: è a metà partita che la
 
 // ---------- PUNTO 5
 C.push(punto('5', 'Gli incarichi: Tribunale, collegi, OCC', '2 min'));
-C.push(schermo('capitolo 11 «Fuori dall’Albo», Figura 8 e grafico delle cariche'));
+C.push(schermo('capitolo 11 «Fuori dall’Albo», Figura 9 e grafico delle cariche'));
 C.push(b('Tribunale: abbiamo chiesto gli incarichi 2021-2025; il Presidente il 13 ottobre ha negato i dati. Resta un obiettivo.'));
 C.push(b([run('OCC Romagna: qui il quadro si rovescia. Le gestrici sono il 53,8% e ricevono il '), run('58,9% degli incarichi', { bold: true }), run(' (320 su 543 in cinque anni).')]));
 C.push(b([run('Imprese della provincia: più si sale, meno donne. Sindaci supplenti 37,3%, sindaci effettivi 29,3%, '), run('presidenti di collegio 20%', { bold: true }), run('. Nessuna carica arriva al 45,7% delle iscritte.')]));
@@ -97,7 +97,7 @@ C.push(frase('Quando gli incarichi passano da regole trasparenti, come all’OCC
 
 // ---------- CHIUSURA
 C.push(punto('▶', 'Chiusura: il nostro assist', '1 min'));
-C.push(schermo('capitolo 12, Figura 9 (la quota femminile a ogni passaggio)'));
+C.push(schermo('capitolo 12, Figura 10 (la quota femminile a ogni passaggio)'));
 C.push(frase([
   'Questa figura è la partita in un colpo d’occhio: siamo tante all’ingresso, sempre meno a ogni passaggio, dai redditi alle presidenze.',
   [run('Il bilancio di genere è il nostro '), run('assist', { bold: true }), run(' all’Ordine: i numeri, gli obiettivi, gli indicatori. Il gol lo facciamo insieme, a partire dal prossimo programma formativo: '), run('nessun panel di soli uomini', { bold: true }), run('. È l’unico indicatore che dipende solo da noi.')],
@@ -106,7 +106,7 @@ C.push(frase([
 
 C.push(vuoto());
 C.push(p(run('Promemoria', { bold: true, size: 20, color: BLU })));
-C.push(b([run('Se manca tempo si saltano: capitolo 7 (genitorialità) e capitolo 10 (questionario nazionale). Mai il capitolo 8 sui relatori.', { size: 20 })]));
+C.push(b([run('Se manca tempo si saltano: capitolo 7 (genitorialità) e capitolo 10 (questionario nazionale). Mai il capitolo 8 sui relatori: 22 eventi, 186 interventi, 51 relatrici, il 27,4%, contro il 45,7% di iscritte.', { size: 20 })]));
 C.push(b([run('In assemblea si sceglie cosa dire, non cosa scrivere: il documento depositato resta completo (capitoli 2, 3 e 12 sono obbligatori).', { size: 20 })]));
 C.push(b([run('Prima di pubblicare: avvisare la Camera di Commercio, come avevano chiesto.', { size: 20 })]));
 
